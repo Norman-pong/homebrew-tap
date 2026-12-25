@@ -1,8 +1,8 @@
 class Envup < Formula
   desc "Synchronize environment variables across shells and user sessions"
   homepage "https://github.com/Norman-pong/envup"
-  url "https://static.crates.io/crates/envup/envup-0.3.0.crate"
-  sha256 "0d4f05c1593af5d9193414036d887301706c84c878498f86009292a24966111d"
+  url "https://static.crates.io/crates/envup/envup-0.4.0.crate"
+  sha256 "c9ec1d65a5455626759bc6e963ad5f02dabc633e14fe907f7c3d522ba8e3e6d2"
   license "MIT"
 
   livecheck do

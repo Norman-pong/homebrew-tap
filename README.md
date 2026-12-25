@@ -21,7 +21,7 @@ brew install padlink
 
 | Formula | 当前版本 | 安装的命令 | 上游 |
 | --- | --- | --- | --- |
-| `envup` | 0.3.0 | `envup` | https://github.com/Norman-pong/envup |
+| `envup` | 0.4.0 | `envup` | https://github.com/Norman-pong/envup |
 | `padlink` | 1.6.2 | `padlinkd`、`padlinkctl` | https://github.com/Norman-pong/padlink |
 
 `padlink` 的首次服务配置、系统权限和手机端安装请参阅[使用指南](https://github.com/Norman-pong/padlink/blob/main/docs/SETUP.md)。Homebrew 安装和测试不会自动启动服务或授予键鼠权限。
