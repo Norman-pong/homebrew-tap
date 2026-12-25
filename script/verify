@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+cd "$(dirname "$0")/.."
+export HOMEBREW_NO_INSTALL_FROM_API=1
+
+brew style Formula/envup.rb Formula/padlink.rb
+brew audit --new --formula norman-pong/tap/envup norman-pong/tap/padlink
+brew install --build-from-source norman-pong/tap/envup
+brew test norman-pong/tap/envup
+brew install --build-from-source norman-pong/tap/padlink
+brew test norman-pong/tap/padlink
