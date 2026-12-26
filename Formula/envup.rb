@@ -1,8 +1,8 @@
 class Envup < Formula
   desc "Synchronize environment variables across shells and user sessions"
   homepage "https://github.com/Norman-pong/envup"
-  url "https://static.crates.io/crates/envup/envup-0.4.0.crate"
-  sha256 "c9ec1d65a5455626759bc6e963ad5f02dabc633e14fe907f7c3d522ba8e3e6d2"
+  url "https://static.crates.io/crates/envup/envup-0.4.1.crate"
+  sha256 "7b576673eced529733153a0213ae9920a16674cedea5ace40fedbc84923f4c8d"
   license "MIT"
 
   livecheck do
@@ -26,6 +26,7 @@ class Envup < Formula
 
   test do
     assert_equal "envup #{version}", shell_output("#{bin}/envup --version").strip
+    assert_equal "envup #{version}", shell_output("#{bin}/envup version").strip
 
     ENV["ENVUP_CONFIG_DIR"] = (testpath/"config").to_s
     (testpath/"import.sh").write("export HOMEBREW_ENVUP_TEST='homebrew-ok'\n")
